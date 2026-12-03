@@ -1,0 +1,328 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-03T21:25:46+00:00",
+  "title": "Design System: Panagiotis Bogka",
+  "extensions": {
+    "colorMeta": {
+      "paper": {
+        "role": "neutral",
+        "displayName": "Cool Paper",
+        "canonical": "oklch(97.5% 0.003 128.5)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252524",
+          "#424241",
+          "#616160",
+          "#828381",
+          "#a4a5a4",
+          "#c9c9c8",
+          "#eeefee"
+        ]
+      },
+      "sheet": {
+        "role": "neutral",
+        "displayName": "Sheet White",
+        "canonical": "oklch(100.0% 0.000 89.9)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Document Ink",
+        "canonical": "oklch(20.8% 0.007 258.4)",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#242527",
+          "#404245",
+          "#5f6165",
+          "#808286",
+          "#a3a5a8",
+          "#c7c9cc",
+          "#edeef1"
+        ]
+      },
+      "graphite": {
+        "role": "neutral",
+        "displayName": "Graphite",
+        "canonical": "oklch(36.6% 0.014 256.8)",
+        "tonalRamp": [
+          "#090b0e",
+          "#222529",
+          "#3e4248",
+          "#5d6269",
+          "#7d838a",
+          "#a1a5ac",
+          "#c5c9cf",
+          "#eceff3"
+        ]
+      },
+      "mute": {
+        "role": "neutral",
+        "displayName": "Margin Grey",
+        "canonical": "oklch(48.7% 0.015 255.6)",
+        "tonalRamp": [
+          "#090b0e",
+          "#22252a",
+          "#3e4248",
+          "#5c6269",
+          "#7d838b",
+          "#a0a5ac",
+          "#c5c9cf",
+          "#ebeff3"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "oklch(88.5% 0.006 137.8)",
+        "tonalRamp": [
+          "#0a0b0a",
+          "#242524",
+          "#414340",
+          "#60625f",
+          "#818380",
+          "#a3a6a3",
+          "#c8cac7",
+          "#edefed"
+        ]
+      },
+      "reliability": {
+        "role": "primary",
+        "displayName": "Reliability Blue",
+        "canonical": "oklch(48.6% 0.217 267.0)",
+        "tonalRamp": [
+          "#020037",
+          "#091666",
+          "#1b339a",
+          "#2f51d1",
+          "#4c76f9",
+          "#759eff",
+          "#a1c6ff",
+          "#ceedff"
+        ]
+      },
+      "automation": {
+        "role": "secondary",
+        "displayName": "Automation Green",
+        "canonical": "oklch(51.5% 0.110 157.6)",
+        "tonalRamp": [
+          "#001103",
+          "#002f17",
+          "#064f2f",
+          "#1f724a",
+          "#46956a",
+          "#76b690",
+          "#a4d8b8",
+          "#d2fae1"
+        ]
+      },
+      "security": {
+        "role": "tertiary",
+        "displayName": "Security Red",
+        "canonical": "oklch(54.5% 0.183 22.4)",
+        "tonalRamp": [
+          "#260000",
+          "#500007",
+          "#7d0d1b",
+          "#ad2731",
+          "#d54e51",
+          "#f17d7b",
+          "#ffaaa6",
+          "#ffd7d3"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The name and the Escalate heading only."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Procedure and section titles."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Role line and escalation links."
+      },
+      "lede": {
+        "displayName": "Lede",
+        "purpose": "One graphite paragraph under each section heading."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Records, rows and running text."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Grey sentence-case keys, table headers, scopes, levels."
+      },
+      "code": {
+        "displayName": "Code",
+        "purpose": "Reference codes, dates and revision only; Martian Mono with tabular figures."
+      }
+    },
+    "shadows": [
+      {
+        "name": "lift-glow",
+        "value": "0 10px 22px -12px rgba(42, 75, 215, 0.7)",
+        "purpose": "Solid button hover only, with a 1px rise."
+      },
+      {
+        "name": "drawer-edge",
+        "value": "0 18px 30px -24px rgba(22, 24, 27, 0.5)",
+        "purpose": "Phone Contents drawer over the page."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "System ease for state transitions and the load-in draw."
+      },
+      {
+        "name": "state",
+        "value": "0.25s",
+        "purpose": "Colour and background transitions."
+      },
+      {
+        "name": "lift",
+        "value": "0.35s",
+        "purpose": "Button lift and glow."
+      },
+      {
+        "name": "rule-draw",
+        "value": "1.1s to 1.4s, 0.15s stagger",
+        "purpose": "Document rules and history bar draw in from the left on load; static under reduced motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "tablet",
+        "value": "1100px"
+      },
+      {
+        "name": "phone",
+        "value": "680px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Solid Button",
+      "kind": "button",
+      "refersTo": "button-solid",
+      "description": "Primary action (Escalate). Ink block that turns reliability blue and lifts on hover.",
+      "html": "<a class=\"ds-btn ds-btn-solid\" href=\"#\"><svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" aria-hidden=\"true\" fill=\"currentColor\"><path d=\"M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.064 2.064 0 1 1 0-4.128 2.064 2.064 0 0 1 0 4.128zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z\"/></svg> Escalate: get in touch</a>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;font:500 16px var(--sans,\"Hanken Grotesk\",sans-serif);text-decoration:none;border:1px solid #16181b;border-radius:0;transition:background-color .25s cubic-bezier(0.16, 1, 0.3, 1),color .25s cubic-bezier(0.16, 1, 0.3, 1),box-shadow .35s cubic-bezier(0.16, 1, 0.3, 1),transform .35s cubic-bezier(0.16, 1, 0.3, 1)} .ds-btn-solid{background:#16181b;color:#f6f7f5} .ds-btn-solid:hover{background:#2a4bd7;border-color:#2a4bd7;box-shadow:0 10px 22px -12px rgba(42,75,215,.7);transform:translateY(-1px)} .ds-btn:active{transform:translateY(0)} .ds-btn:focus-visible{outline:2px solid #2a4bd7;outline-offset:3px}"
+    },
+    {
+      "name": "Line Button",
+      "kind": "button",
+      "refersTo": "button-line",
+      "description": "Secondary action (GitHub). Outlined on sheet white; inverts to ink on hover.",
+      "html": "<a class=\"ds-btn-line\" href=\"#\">GitHub</a>",
+      "css": ".ds-btn-line{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;font:500 16px \"Hanken Grotesk\",sans-serif;text-decoration:none;color:#16181b;background:#fff;border:1px solid #16181b;border-radius:0;transition:background-color .25s cubic-bezier(0.16, 1, 0.3, 1),color .25s cubic-bezier(0.16, 1, 0.3, 1)} .ds-btn-line:hover{background:#16181b;color:#f6f7f5} .ds-btn-line:focus-visible{outline:2px solid #2a4bd7;outline-offset:3px}"
+    },
+    {
+      "name": "Procedure Index",
+      "kind": "nav",
+      "refersTo": "index-link",
+      "description": "Live table of contents: ink-coded mono codes, current section underlined in its ink.",
+      "html": "<ol class=\"ds-index\"><li><a class=\"ds-index-link\" style=\"color:#2a4bd7\" href=\"#\" aria-current=\"location\"><span class=\"ds-code\">RB-01</span><span class=\"ds-index-label\">Keep it running<small>Kubernetes · Helm · Flux CD · AWS</small></span></a></li><li><a class=\"ds-index-link\" style=\"color:#1d7a4e\" href=\"#\"><span class=\"ds-code\">RB-02</span><span class=\"ds-index-label\">Automate the toil<small>Terraform · GitHub Actions · Python</small></span></a></li><li><a class=\"ds-index-link\" style=\"color:#c4313b\" href=\"#\"><span class=\"ds-code\">RB-03</span><span class=\"ds-index-label\">Secure by default<small>Splunk Cloud · Cortex XSOAR</small></span></a></li></ol>",
+      "css": ".ds-index{list-style:none;padding:0;margin:0;max-width:340px;border-top:1px solid #16181b;font-family:\"Hanken Grotesk\",sans-serif;background:#f6f7f5} .ds-index-link{display:flex;align-items:baseline;gap:12px;padding:15px 0;border-bottom:1px solid #d7dad6;text-decoration:none;font-size:18px;font-weight:500;transition:color .3s cubic-bezier(0.16, 1, 0.3, 1)} .ds-index-link[aria-current]{box-shadow:inset 0 -2px 0 currentColor} .ds-code{font-family:\"Martian Mono\",ui-monospace,monospace;font-size:.7em;min-width:46px;font-variant-numeric:tabular-nums} .ds-index-label{display:grid;color:#16181b} .ds-index-label small{font-size:14px;font-weight:400;color:#5a6068;line-height:1.4;margin-top:3px} .ds-index-link:hover .ds-index-label{text-decoration:underline} .ds-index-link:focus-visible{outline:2px solid #2a4bd7;outline-offset:3px}"
+    },
+    {
+      "name": "Contents Toggle",
+      "kind": "button",
+      "refersTo": "contents-toggle",
+      "description": "Phone and tablet header control that opens the procedure index drawer.",
+      "html": "<button class=\"ds-toggle\" type=\"button\" aria-expanded=\"false\">Contents <svg viewBox=\"0 0 12 12\" width=\"12\" height=\"12\" aria-hidden=\"true\"><path d=\"M2 4l4 4 4-4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/></svg></button>",
+      "css": ".ds-toggle{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 14px;border:1px solid #16181b;border-radius:0;background:#fff;color:#16181b;font:500 14px \"Hanken Grotesk\",sans-serif;cursor:pointer} .ds-toggle:hover{background:#16181b;color:#f6f7f5} .ds-toggle:focus-visible{outline:2px solid #2a4bd7;outline-offset:3px}"
+    },
+    {
+      "name": "Tool Table",
+      "kind": "custom",
+      "description": "Ruled procedure table: ink-coded tick, tool name, grey use; rows tint to sheet on hover.",
+      "html": "<table class=\"ds-tools\"><thead><tr><th>Tool</th><th>Used for</th></tr></thead><tbody><tr><td class=\"ds-tool\"><span class=\"ds-tick\"></span>Kubernetes</td><td class=\"ds-use\">orchestration</td></tr><tr><td class=\"ds-tool\"><span class=\"ds-tick\"></span>Flux CD</td><td class=\"ds-use\">GitOps delivery</td></tr></tbody></table>",
+      "css": ".ds-tools{width:100%;max-width:560px;border-collapse:collapse;font-family:\"Hanken Grotesk\",sans-serif;color:#16181b;background:#f6f7f5} .ds-tools th{text-align:left;font-weight:400;font-size:14px;color:#5a6068;padding:0 16px 10px 0;border-bottom:1px solid #16181b} .ds-tools td{padding:14px 16px 14px 0;border-bottom:1px solid #d7dad6} .ds-tools tbody tr{transition:background-color .25s cubic-bezier(0.16, 1, 0.3, 1)} .ds-tools tbody tr:hover{background:#fff} .ds-tool{font-weight:600;font-size:18px} .ds-tick{display:inline-block;width:9px;height:9px;margin-right:12px;background:#2a4bd7} .ds-use{color:#5a6068}"
+    },
+    {
+      "name": "Escalation Link",
+      "kind": "custom",
+      "refersTo": "policy-link",
+      "description": "Ruled policy row: level label, large display link, sub-line, arrow that slides on hover.",
+      "html": "<div class=\"ds-policy\"><span class=\"ds-lvl\">Level 1</span><a class=\"ds-policy-link\" href=\"#\"><svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" aria-hidden=\"true\" fill=\"currentColor\"><path d=\"M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.064 2.064 0 1 1 0-4.128 2.064 2.064 0 0 1 0 4.128zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z\"/></svg><span>Message me on LinkedIn<small>The quickest way to reach me</small></span><svg viewBox=\"0 0 20 20\" width=\"22\" height=\"22\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 10h12M11 5l5 5-5 5\"/></svg></a></div>",
+      "css": ".ds-policy{display:grid;grid-template-columns:100px minmax(0,1fr);gap:16px;align-items:center;border-top:1px solid #16181b;border-bottom:1px solid #d7dad6;max-width:640px;background:#f6f7f5;color:#16181b} .ds-lvl{font:14px \"Hanken Grotesk\",sans-serif;color:#5a6068} .ds-policy-link{font-family:\"Bricolage Grotesque\",sans-serif;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:18px;padding:24px 12px 24px 0;text-decoration:none;color:inherit;font-size:1.6rem;font-weight:600;letter-spacing:-.02em;line-height:1.2;transition:color .25s cubic-bezier(0.16, 1, 0.3, 1)} .ds-policy-link small{display:block;font:400 15px \"Hanken Grotesk\",sans-serif;letter-spacing:0;color:#5a6068;margin-top:4px} .ds-policy-link svg:last-child{transition:transform .4s cubic-bezier(0.16, 1, 0.3, 1)} .ds-policy-link:hover{color:#2a4bd7} .ds-policy-link:hover svg:last-child{transform:translateX(6px)} .ds-policy-link:focus-visible{outline:2px solid #2a4bd7;outline-offset:3px}"
+    },
+    {
+      "name": "Work Record",
+      "kind": "list",
+      "refersTo": "work-record",
+      "description": "Ruled record of real work in a procedure: claim with inline figure left, explanation right; stacks on phones.",
+      "html": "<div class=\"ds-work\"><p class=\"ds-work-head\">Work at Pfizer</p><ul><li><strong>A global Kubernetes platform on AWS</strong><p>I manage it and keep it reliable, secure and cost-efficient.</p></li></ul></div>",
+      "css": ".ds-work{max-width:820px;font-family:'Hanken Grotesk',sans-serif;color:#16181b}.ds-work-head{font-size:14px;color:#5a6068;padding-bottom:10px;border-bottom:1px solid #16181b;margin:0}.ds-work ul{list-style:none;margin:0;padding:0}.ds-work li{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:24px;padding:20px 0;border-bottom:1px solid #d7dad6;align-items:baseline}.ds-work strong{font-size:19px;font-weight:600;line-height:1.3}.ds-work p{margin:0;font-size:16px;line-height:1.55;color:#3a3f46}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Runbook",
+    "overview": "The site is the runbook a team would want for this engineer: an owner record, three procedures, a service history and an escalation policy, read top to bottom as one ruled document. Personality lives in document craft (hairline and full-ink rules, reference codes, three coded inks), never in decoration or a costume. It is light, cool and paper-like; dark, terminal or hacker looks are outside this system.\n\nDensity is that of a well-set reference document: generous section padding, tight ruled rows inside each section. Everything is a band or a row; nothing floats as a card. Colour is information, not atmosphere: each ink names a pillar of the work, and a reader who learns the code once can read it everywhere (index, gutter codes, tool ticks, stack list, history codes).",
+    "keyCharacteristics": [
+      "Cool paper ground with near-black ink and two weights of rule (hairline grey for rows, full ink for structure).",
+      "Three pillar inks (reliability blue, automation green, security red) used to code content.",
+      "Bricolage Grotesque display at tight tracking over Hanken Grotesk text; Martian Mono only for codes, dates and data.",
+      "Square corners everywhere; borders, not fills or shadows, define controls.",
+      "Reference codes (RB-01, EXP-2026) on every entry, in a fixed station order that ends at Escalate.",
+      "No ornament, and one motion moment (rules drawing in on load)."
+    ],
+    "rules": [
+      {
+        "name": "The Ink Is Meaning Rule",
+        "body": "Blue, green and red each stand for one pillar of the work and appear only where they code that pillar. Neutral entries (education, community, RB-04, RB-05) stay in document ink. Never use an ink for decoration, a background wash or a section tint.",
+        "section": "colors"
+      },
+      {
+        "name": "The Transient Blue Rule",
+        "body": "The only non-coding use of colour is reliability blue as the interaction state (hover, focus). It never appears at rest on a non-reliability element.",
+        "section": "colors"
+      },
+      {
+        "name": "The Mono Means Data Rule",
+        "body": "Martian Mono is for identifiers, dates and the revision number. Never set a sentence, a heading or a button in it.",
+        "section": "typography"
+      },
+      {
+        "name": "The Sentence-Case Label Rule",
+        "body": "Labels are small, grey and sentence case. Nothing on the page uses uppercase tracking.",
+        "section": "typography"
+      },
+      {
+        "name": "The Ruled Not Raised Rule",
+        "body": "Structure comes from 1px rules: full ink for section and table heads, hairline for rows. Surfaces are flat at rest; a shadow appears only in response to state or for an overlay.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** build every new section as a full-width ruled band with a reference code in the gutter and a full-ink closing rule.",
+      "**Do** code content with the pillar ink that names it, and leave everything else in document ink.",
+      "**Do** set codes, dates and revisions in Martian Mono with tabular figures, and everything readable in Hanken Grotesk.",
+      "**Do** keep controls square with a 1px ink border; primary is solid ink, secondary is outlined on sheet.",
+      "**Do** keep motion to rules drawing in and state transitions on the system ease, with a static reduced-motion path."
+    ],
+    "donts": [
+      "**Don't** introduce cards, rounded corners or floating panels; use ruled rows.",
+      "**Don't** use the pillar inks as backgrounds, tints, gradients or decoration.",
+      "**Don't** add ornaments such as stamps, badges or seals; the rules, codes and inks carry the personality.",
+      "**Don't** set uppercase tracked labels above headings; labels are grey, small and sentence case.",
+      "**Don't** return to a dark or terminal-styled look; this system is paper and ink."
+    ]
+  }
+}

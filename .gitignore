@@ -22,3 +22,9 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Local tool state
+.claude/settings.local.json
+.impeccable/*.local.json
+.impeccable/hook.cache.json
+.impeccable/hook.pending.json
