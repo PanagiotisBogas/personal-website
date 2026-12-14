@@ -234,7 +234,7 @@ export default function App() {
               <span className="code h2__code" aria-hidden="true">RB-05</span>
               Escalate
             </h2>
-            <p className="lede">Something worth talking about? Here is the escalation policy.</p>
+            <p className="lede">Let's connect.</p>
             <ol className="policy">
               <li>
                 <span className="label policy__lvl">Level 1</span>
